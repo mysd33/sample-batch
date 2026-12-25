@@ -1,0 +1,17 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="SampleBatchApplicationForCommandLine" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
+    <option name="FRAME_DEACTIVATION_UPDATE_POLICY" value="UpdateClassesAndResources" />
+    <module name="sample-batch" />
+    <option name="PROGRAM_PARAMETERS" value="--spring.profiles.active=dev,log_default,commandline --spring.batch.job.name=job001 param01=aaa param02=bbb input-file-name=files/input/todolist.csv" />
+    <option name="SPRING_BOOT_MAIN_CLASS" value="com.example.batch.SampleBatchApplicationForCommandLine" />
+    <extension name="coverage">
+      <pattern>
+        <option name="PATTERN" value="com.example.batch.*" />
+        <option name="ENABLED" value="true" />
+      </pattern>
+    </extension>
+    <method v="2">
+      <option name="Make" enabled="true" />
+    </method>
+  </configuration>
+</component>
